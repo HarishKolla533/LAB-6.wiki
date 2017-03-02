@@ -28,7 +28,11 @@ This application is used to find the local date and time of a city. It consists 
 
 ![](https://github.com/HarishKolla533/LAB-6/blob/master/Documentation/Screenshots/home%20page.PNG)
 
+**Details Page:**
+
 ![](https://github.com/HarishKolla533/LAB-6/blob/master/Documentation/Screenshots/enter%20city.PNG)
+
+**Output Page:**
 
 ![](https://github.com/HarishKolla533/LAB-6/blob/master/Documentation/Screenshots/Output.PNG)
 
